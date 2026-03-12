@@ -1,0 +1,7 @@
+{
+  "name": "Faithful Soul",
+  "description": "Your Islamic Companion — Quran, Hadith & Guidance with AI Mufti",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
